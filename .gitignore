@@ -1,0 +1,23 @@
+# Maven & Java
+**/target/
+*.class
+*.jar
+*.war
+*.log
+
+# Environment secrets
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Frontend Node & Vite build
+**/node_modules/
+**/dist/
+
+# IDEs & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
